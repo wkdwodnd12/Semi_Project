@@ -1,0 +1,75 @@
+/* src/Page/Shop.css */
+
+.shop-container {
+    padding: 50px 4%;
+    background-color: #000;
+    color: #f0f0f0;
+    min-height: 100vh;
+    background-image: radial-gradient(circle at top, #1a1a1a 0%, #000 70%);
+}
+
+.shop-title {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 50px;
+    padding-bottom: 25px;
+    text-align: center;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+
+    /* ✨ 문제의 그라디언트 효과를 삭제하고, 아래의 간단한 색상으로 대체합니다. */
+    color: #e0e0e0; /* 밝은 회색으로 텍스트 색상 지정 */
+
+    border-bottom: 1px solid #222;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.category-filters {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 60px;
+    flex-wrap: wrap;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.filter-btn {
+    background-color: transparent;
+    color: #a0a0a0;
+    border: 1px solid #444;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.2s ease-in-out;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.filter-btn:hover {
+    color: white;
+    border-color: #777;
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.filter-btn.active {
+    background: #fff;
+    color: #000;
+    border-color: #fff;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 35px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* ... 이하 모달 및 반응형 스타일은 이전과 동일합니다 ... */

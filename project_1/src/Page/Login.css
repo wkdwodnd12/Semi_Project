@@ -1,0 +1,117 @@
+/* 전체 레이아웃 중앙 정렬 */
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: #fff; /* 화이트 배경 */
+  color: #000; /* 블랙 글씨 */
+  font-family: "Noto Sans KR", sans-serif;
+}
+
+/* 타이틀 */
+.login-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+}
+
+/* 입력 폼 */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  width: 320px;
+}
+
+.login-input {
+  padding: 12px;
+  margin: 12px 0;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.login-input:focus {
+  border-bottom: 1px solid #6c5ce7; /* 포인트 퍼플 */
+}
+
+/* 버튼 */
+.login-button {
+  margin-top: 20px;
+  padding: 12px;
+  background: #000; /* 블랙 버튼 */
+  color: #fff;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.login-button:hover {
+  background: #333; /* hover 시 밝은 블랙 */
+  transform: translateY(-2px); /* 살짝 뜨는 효과 */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* 안내 문구 전체 */
+.signup-link {
+  font-size: 0.85rem;
+  color: #888;
+  margin-top: 15px;
+  text-align: center;
+}
+
+/* 회원가입 강조 부분 */
+.signup-link .signup-highlight {
+  font-weight: bold; /* 기본 볼드 */
+  color: #000; /* 검은색 */
+  text-decoration: underline; /* 링크처럼 밑줄 */
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.signup-link .signup-highlight:hover {
+  font-weight: 900; /* hover 시 더 두껍게 */
+  color: #000; /* 색은 그대로 유지 (진해보이게) */
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  background: #1c1c1c;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.menu span {
+  margin-left: 20px;
+  cursor: pointer;
+}
+
+.login-btn {
+  background: transparent;
+  border: none;
+  color: #aaa;
+  padding: 6px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+.login-btn:hover {
+  background: #2a2a2a;
+  color: #fff;
+}
